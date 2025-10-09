@@ -41,6 +41,22 @@ export class Navbar {
       path: '/demos',
     },
     {
+      label: 'Useful Links',
+      path: '/links',
+    },
+    {
+      label: 'Useful Links RX',
+      path: '/links-rx',
+    },
+    {
+      label: 'Counter Lab',
+      path: '/counter-lab',
+    },
+    {
+      label: 'Counter Lab Events',
+      path: '/counter-lab-es',
+    },
+    {
       label: 'Support',
       path: '/support',
     },
